@@ -1,0 +1,54 @@
+[
+  {
+    "key": "hpi_germany",
+    "title": "House price index (2015 = 100), quarterly, Germany",
+    "publisher": "Eurostat",
+    "dataset_code": "prc_hpi_q",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hpi_q?format=JSON&lang=EN&geo=DE&purchase=TOTAL&purchase=DW_NEW&purchase=DW_EXST&unit=I15_Q&unit=RCH_A",
+    "landing_page": "https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_q/default/table",
+    "licence": "Eurostat copyright/licence policy - reuse permitted with attribution",
+    "file": "eurostat_hpi_germany.json",
+    "bytes": 11477,
+    "sha256": "a6ca7d5db0a2a8789ba230488043ccce713cd8e17d63630a09790a62573fe90f",
+    "retrieved_utc": "2026-08-17T07:11:49+00:00"
+  },
+  {
+    "key": "hpi_europe",
+    "title": "House price index (2015 = 100), quarterly, selected EU economies",
+    "publisher": "Eurostat",
+    "dataset_code": "prc_hpi_q",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hpi_q?format=JSON&lang=EN&geo=EU27_2020&geo=DE&geo=FR&geo=NL&geo=ES&geo=PL&purchase=TOTAL&unit=I15_Q",
+    "landing_page": "https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_q/default/table",
+    "licence": "Eurostat copyright/licence policy - reuse permitted with attribution",
+    "file": "eurostat_hpi_europe.json",
+    "bytes": 12261,
+    "sha256": "743ba7c8b8873c6d085a01250f6630545fd96c0558ac966c56cdd69dc6a78a8f",
+    "retrieved_utc": "2026-08-17T07:11:49+00:00"
+  },
+  {
+    "key": "hicp_germany",
+    "title": "HICP - all items (2015 = 100), monthly, Germany",
+    "publisher": "Eurostat",
+    "dataset_code": "prc_hicp_midx",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_midx?format=JSON&lang=EN&geo=DE&coicop=CP00&unit=I15",
+    "landing_page": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_midx/default/table",
+    "licence": "Eurostat copyright/licence policy - reuse permitted with attribution",
+    "file": "eurostat_hicp_germany.json",
+    "bytes": 19002,
+    "sha256": "42c1aba25e900b1e29ece1c6e41e83c2e8d3af23eccbc68fdf0a991e7b978000",
+    "retrieved_utc": "2026-08-17T07:11:49+00:00"
+  },
+  {
+    "key": "munich_rent",
+    "title": "Munich rent index 1999 (Munchner Mietspiegel), 3,082 dwellings",
+    "publisher": "Department of Statistics, LMU Munich",
+    "dataset_code": "rent99",
+    "url": "http://www.bamlss.org/misc/rent99.raw",
+    "landing_page": "https://www.uni-goettingen.de/de/551625.html",
+    "licence": "Published as supplementary teaching material to Fahrmeir et al. (2013)",
+    "file": "munich_rent99.raw",
+    "bytes": 170514,
+    "sha256": "7cdb3bf10a166040b73242b335862b8ab615720efcadf15967d5cea69b3ade43",
+    "retrieved_utc": "2026-08-17T07:11:49+00:00"
+  }
+]

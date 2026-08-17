@@ -1,0 +1,16 @@
+# Core analysis stack. Pinned to minor versions that this project was built and
+# verified against (Python 3.13.9).
+pandas>=2.2,<3.0
+numpy>=2.0,<3.0
+scikit-learn>=1.5,<2.0
+matplotlib>=3.8,<4.0
+joblib>=1.4,<2.0
+
+# Notebooks
+jupyterlab>=4.0
+nbformat>=5.9
+nbconvert>=7.0
+ipykernel>=6.29
+
+# Tests
+pytest>=8.0

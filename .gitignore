@@ -1,0 +1,20 @@
+# Raw downloads are rebuilt by `python -m src.download_data`; the checksummed
+# manifest is committed so results stay traceable without shipping the data.
+data/raw/*
+!data/raw/MANIFEST.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.DS_Store

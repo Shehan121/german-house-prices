@@ -1,0 +1,18 @@
+{
+  "best_model": "Ridge (alpha=10)",
+  "test_scores": {
+    "RMSE": 134.14201639076504,
+    "MAE": 101.08790086234953,
+    "R2": 0.5377628052675538,
+    "MAPE_pct": 25.65652933346551
+  },
+  "baseline_test_scores": {
+    "RMSE": 197.59531790825008,
+    "MAE": 149.821630705536,
+    "R2": -0.0029713499793369014,
+    "MAPE_pct": 39.65175301983576
+  },
+  "rmse_improvement_vs_baseline_pct": 32.11,
+  "n_train": 2465,
+  "n_test": 617
+}

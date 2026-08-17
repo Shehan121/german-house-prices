@@ -1,0 +1,5 @@
+,RMSE,MAE,R2
+Ridge,3.0199,2.3784,0.7769
+Persistence baseline,3.0254,2.3812,0.7761
+Ridge (strong),3.2159,2.5302,0.747
+Random Forest,4.7597,3.6436,0.4458

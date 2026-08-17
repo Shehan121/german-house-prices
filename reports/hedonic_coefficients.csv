@@ -1,0 +1,65 @@
+,coefficient_eur
+"Living area (per sd, ~24 sqm)",111.9
+Location: Top,63.24
+Built 1990-1999,62.53
+Built 1949-1965,-55.8
+District 232,54.72
+District 1921,-54.22
+Location: Average,-51.1
+District 153,43.27
+Built 1978-1989,42.39
+District 426,41.87
+District 563,39.99
+District 543,34.75
+Amenity score (per sd),34.27
+District 816,-33.32
+District 2522,-30.13
+Built pre-1949,-28.53
+Central heating: no,-27.41
+Central heating: yes,27.41
+District 734,-25.97
+District 163,-25.83
+District 2524,-25.45
+District 210,25.11
+District 611,-24.94
+District 231,24.37
+District 822,23.79
+"Building age (per sd, ~22 yrs)",-22.31
+District 1132,-22.19
+District 963,-22.07
+Built 1966-1977,-20.59
+District 1812,-19.36
+District 2526,-18.86
+District 1012,-17.99
+District 1957,-17.74
+District 350,17.49
+District 1402,-17.43
+District 914,-16.1
+District 1714,-15.6
+District 413,15.49
+District 1243,14.16
+District 1713,-14.16
+District 1711,13.45
+Location: Good,-12.14
+District 1712,-11.45
+District 2221,10.95
+District 422,10.91
+District 713,10.58
+Bathroom: Premium,-10.36
+Bathroom: Standard,10.36
+District 1912,8.92
+District 1342,-7.15
+District 531,6.98
+District 2024,6.66
+District 321,6.59
+District 372,5.99
+District 711,4.68
+District 1013,-4.6
+District 411,3.16
+District 1942,2.91
+District 360,2.62
+District 623,-2.05
+District infrequent_sklearn,-1.73
+District 1641,-1.08
+Kitchen: Standard,1.06
+Kitchen: Premium,-1.06

@@ -1,0 +1,32 @@
+{
+  "best_model": "Ridge",
+  "test_scores": {
+    "RMSE": 3.019917628941016,
+    "MAE": 2.378379117603892,
+    "R2": 0.7769172301338945,
+    "MAPE_pct": 149.2997347622503
+  },
+  "persistence_baseline": {
+    "RMSE": 3.025413194920654,
+    "MAE": 2.3812499999999996,
+    "R2": 0.7761045711664882,
+    "MAPE_pct": 129.31810320357232
+  },
+  "n_train_quarters": 60,
+  "n_test_quarters": 16,
+  "test_period": "2021-Q4 to 2025-Q3",
+  "features": [
+    "yoy_lag1",
+    "qoq_lag1",
+    "yoy_lag2",
+    "qoq_lag2",
+    "yoy_lag3",
+    "qoq_lag3",
+    "yoy_lag4",
+    "qoq_lag4",
+    "inflation_lag1",
+    "real_yoy_lag1",
+    "yoy_momentum",
+    "gap_to_trend"
+  ]
+}
