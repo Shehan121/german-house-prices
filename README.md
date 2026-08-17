@@ -10,6 +10,11 @@ methodology:
 | **A** | **Hedonic model** — what makes one dwelling cost more than another? | monthly net rent (EUR) | random split + 5-fold CV |
 | **B** | **Index forecast** — where do German house prices go next quarter? | next-quarter YoY change (%) | expanding-window `TimeSeriesSplit` |
 
+[![tests](https://github.com/Shehan121/german-house-prices/actions/workflows/tests.yml/badge.svg)](https://github.com/Shehan121/german-house-prices/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-2.2-150458?logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1.5-F7931E?logo=scikitlearn&logoColor=white)
+
 All four datasets are downloaded from their original public endpoints by a
 script, checksummed, and cited in **[DATA_SOURCES.md](DATA_SOURCES.md)**.
 
