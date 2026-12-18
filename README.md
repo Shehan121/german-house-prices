@@ -18,6 +18,9 @@ methodology:
 All four datasets are downloaded from their original public endpoints by a
 script, checksummed, and cited in **[DATA_SOURCES.md](DATA_SOURCES.md)**.
 
+
+![Demo](./assets/demo.gif)
+
 ---
 
 ## Headline findings
