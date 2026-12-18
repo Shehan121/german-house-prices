@@ -21,6 +21,15 @@ script, checksummed, and cited in **[DATA_SOURCES.md](DATA_SOURCES.md)**.
 
 ![Demo](./assets/demo.gif)
 
+## Quick start
+
+```bash
+git clone https://github.com/Shehan121/german-house-prices.git
+cd german-house-prices
+pip install -r requirements.txt
+make all
+```
+
 ---
 
 ## Headline findings
